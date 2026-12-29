@@ -10,8 +10,9 @@ Route::middleware('guest')->group(function () {
     Route::get('/auth/google/callback', [GoogleController::class, 'callback'])->name('google.callback');
 });
 
-Route::middleware('auth')->group(function () {
-    Route::post('/logout', [GoogleController::class, 'logout'])->name('logout');
+Route::post('/logout', [GoogleController::class, 'logout'])->middleware('auth')->name('logout');
+
+Route::middleware(['auth', 'role:user'])->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::patch('/dashboard/links/{link}', [DashboardController::class, 'toggle'])->name('links.toggle');
     Route::delete('/dashboard/links/{link}', [DashboardController::class, 'destroy'])->name('links.destroy');
