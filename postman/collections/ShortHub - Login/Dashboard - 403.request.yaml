@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8000/dashboard
+method: GET
+headers:
+  Cookie: laravel-session=eyJpdiI6IjBiZ29hUk91WUpyRCs2OEpoQmpzMkE9PSIsInZhbHVlIjoicXBOdyt6L2JZU1ZaN1M2Q0d2YVpFN2lCTHVzR2NLL2Z2WDR2eGlRSkx2U3RneGMrQkQ0eVhqbTJ2ZUlMYjhTTjdZQkhrUGtyRm1lRUg2aTdRV09KMlhaWVhld05VOVAydXZCbU1PR1hMMVdMamJvMDhBTlBpYlhBek9MZVo2NUsiLCJtYWMiOiI3NTczYjkzOThhYmU4ZmM0MmY1MTlhOGFkNjkxNzMzYWUyYTdmZTcwNzUyMmQ5MDEwZDNiZDRhMGQzYzAxOTYzIiwidGFnIjoiIn0%3D
+settings:
+  followRedirects: false
+order: 8000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8000/panel-minul/login
+method: GET
+settings:
+  followRedirects: false
+order: 6000

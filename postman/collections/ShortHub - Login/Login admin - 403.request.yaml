@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8000/panel-minul
+method: GET
+headers:
+  Cookie: laravel-session=eyJpdiI6IjYrVVF0WEZmTzBTUFNHVTA0NWV0aFE9PSIsInZhbHVlIjoiRE5vOXpYOURKaExESFJqaUR0bUJUU05rQVN0ZVJ3RlFTMGxtaWNybkVURkk4RjhBL2pNV2pVNisxNHhRYU1kUDh1RnFyc09rMjBiNldBMDBBYmlPRWl6QzlpdDlGTzRCQnJ2UUd6djViQTk5RmQyQVZ0NVhIbW9GMG9tL2RuTzUiLCJtYWMiOiJjMzQ4OTA5OWYwNjQxZDEzYjRkY2VjYWEwZjYwMTZiYzlhNDJiZGE2YjgxMGUxMGU3ZmRlY2QwODg2ZjhjNjhlIiwidGFnIjoiIn0%3D
+settings:
+  followRedirects: false
+order: 7000
