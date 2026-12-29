@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8000/dashboard
+method: GET
+headers:
+  Accept: application/json
+settings:
+  followRedirects: false
+order: 4000

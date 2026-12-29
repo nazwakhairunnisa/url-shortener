@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8000/auth/google/callback
+method: GET
+settings:
+  followRedirects: false
+order: 3000
