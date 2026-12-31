@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://localhost:8000/api/links/docs-laravel
+method: DELETE
+examples: .resources/Delete Link.resources/examples
+order: 4000

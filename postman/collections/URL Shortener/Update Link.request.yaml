@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8000/api/links/Gof2sMU
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+        "original_url": "https://laravel.com",
+        "is_active": "ya"
+    }
+examples: .resources/Update Link.resources/examples
+order: 3000

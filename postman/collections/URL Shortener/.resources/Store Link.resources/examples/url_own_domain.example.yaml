@@ -1,0 +1,35 @@
+$kind: http-example
+request:
+  url: http://localhost:8000/api/links
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "original_url": "http://localhost:8000/abc"
+      }
+response:
+  statusCode: 422
+  statusText: Unprocessable Content
+  headers:
+    Host: localhost:8000
+    Connection: close
+    X-Powered-By: PHP/8.3.6
+    Cache-Control: no-cache, private
+    Date: Thu, 31 Dec 2026 02:27:56 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "message": "URL_OWN_DOMAIN",
+        "errors": {
+          "original_url": [
+            "URL_OWN_DOMAIN"
+          ]
+        }
+      }
+order: 4000

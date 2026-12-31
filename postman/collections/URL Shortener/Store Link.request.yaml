@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8000/api/links
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+        "original_url": "https://laravel.com"
+    }
+scripts:
+  - type: beforeRequest
+    code: ""
+    language: text/javascript
+examples: .resources/Store Link.resources/examples
+order: 1000

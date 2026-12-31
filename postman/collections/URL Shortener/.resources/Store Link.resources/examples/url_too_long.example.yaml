@@ -1,0 +1,35 @@
+$kind: http-example
+request:
+  url: http://localhost:8000/api/links
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "original_url": "https://laravel.com/{{panjang}}"
+      }
+response:
+  statusCode: 422
+  statusText: Unprocessable Content
+  headers:
+    Host: localhost:8000
+    Connection: close
+    X-Powered-By: PHP/8.3.6
+    Cache-Control: no-cache, private
+    Date: Thu, 31 Dec 2026 02:44:07 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "message": "URL_TOO_LONG",
+        "errors": {
+          "original_url": [
+            "URL_TOO_LONG"
+          ]
+        }
+      }
+order: 10000
