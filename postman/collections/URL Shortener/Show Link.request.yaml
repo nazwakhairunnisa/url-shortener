@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://localhost:8000/api/links/docs-laravel
+url: http://localhost:8000/api/links/aHjnWKe
 method: GET
 examples: .resources/Show Link.resources/examples
 order: 2000
