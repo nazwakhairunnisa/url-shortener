@@ -8,6 +8,8 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
-Route::apiResource('links', LinkController::class)
-    ->except('index')
-    ->scoped(['link' => 'code']);
+if (app()->environment('local', 'testing')) {
+    Route::apiResource('links', LinkController::class)
+        ->except('index')
+        ->scoped(['link' => 'code']);
+}
