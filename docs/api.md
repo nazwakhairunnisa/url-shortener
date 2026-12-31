@@ -13,7 +13,7 @@ Header: `Accept: application/json`
 | Delete | DELETE | `/links/{code}` | 200 `LINK_DELETED` (soft delete) |
 
 ## Store
-
+![Store link berhasil](images/crud/store_link.png)
 Request (`alias` opsional, tanpa alias dibuat kode acak 7 karakter):
 
 ```json
@@ -39,7 +39,7 @@ Response 201:
 ```
 
 ## Show
-
+![Store link berhasil](images/crud/show_link.png)
 Response 200:
 
 ```json
@@ -60,7 +60,7 @@ Response 200:
 ```
 
 ## Update
-
+![Store link berhasil](images/crud/update_link.png)
 Request (kedua field wajib):
 
 ```json
@@ -88,7 +88,7 @@ Response 200:
 ```
 
 ## Delete
-
+![Store link berhasil](images/crud/delete_link.png)
 Response 200:
 
 ```json
